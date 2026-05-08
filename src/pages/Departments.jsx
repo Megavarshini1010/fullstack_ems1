@@ -1,17 +1,11 @@
-// ─────────────────────────────────────────────
-//  pages/Departments.jsx
-//  Pure UI — all logic lives in useDepartments hook
-// ─────────────────────────────────────────────
 import React from "react";
 import { Box, Button } from "@mui/material";
 import { ThemeProvider } from "@mui/material/styles";
+import {
+  orangeTheme, DeptTable, DeptAddDialog, DeptEditDialog,
+  DeptEditConfirmDialog, ConfirmDialog,
+} from "../components";
 
-import { orangeTheme }           from "../components/shared/orangeTheme";
-import DeptTable                 from "../components/department/DeptTable";
-import DeptAddDialog             from "../components/department/DeptAddDialog";
-import DeptEditDialog            from "../components/department/DeptEditDialog";
-import DeptEditConfirmDialog     from "../components/department/DeptEditConfirmDialog";
-import ConfirmDialog             from "../components/ConfirmDialog";
 import { useDepartments }        from "../hooks/useDepartments";
 import {
   deptPageWrapperSx,

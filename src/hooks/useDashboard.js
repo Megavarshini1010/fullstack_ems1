@@ -11,7 +11,7 @@ import {
   updateDepartment,
   deleteDepartment,
   getDepartmentEmployeeCount,
-} from "../services/departmentService";
+} from "../service/departmentService";
 import { showToast } from "../utils/toastUtils";
 import { validateDeptName, LETTERS_ONLY } from "../utils/departmentUtils";
 

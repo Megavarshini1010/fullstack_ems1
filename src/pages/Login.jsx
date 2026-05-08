@@ -3,8 +3,7 @@ import { Box, Typography, TextField, Button,
   Checkbox, FormControlLabel, IconButton, InputAdornment } from "@mui/material";
 import { Visibility, VisibilityOff } from "@mui/icons-material";
 import AuthLayout from "../layouts/auth/AuthLayout";
-import ForgotPasswordDialog from "../components/ForgetPasswordDialog";
-import SocialButton from "../components/SocialButton";                
+import { ForgotPasswordDialog, SocialButton, GoogleIcon, GitHubIcon } from "../components";
 import { useLogin } from "../hooks/useLogin";
 import {
   slideInUp, cardSx, textFieldSx, loginButtonSx,
@@ -12,8 +11,6 @@ import {
   dividerRowSx, dividerLineSx, socialRowSx,
   signUpTextSx, signUpLinkSx, headerBoxSx,
 } from "../styles/authStyles";
-import {GoogleIcon,GitHubIcon} from "../components/AuthIcon"
-    
 const Login = () => {
   const {
     form, loading, showPassword, openForgot,

@@ -26,11 +26,9 @@ const Navbar = ({
 
   // Sign out handler
   const handleSignOut = () => {
-    // Clear any auth tokens / session storage
-    localStorage.removeItem("token");       // adjust key to whatever you store
-    sessionStorage.removeItem("token");     // adjust if you use sessionStorage
+Cookies.remove("user");
     setOpen(false);
-    navigate("/login");                     // adjust to your login route
+    navigate("/login");                   
   };
 
   return (

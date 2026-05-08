@@ -1,6 +1,4 @@
-// ─────────────────────────────────────────────
-//  store/departmentSlice.js
-// ─────────────────────────────────────────────
+
 import { createSlice } from "@reduxjs/toolkit";
 
 const departmentSlice = createSlice({

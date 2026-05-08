@@ -3,11 +3,14 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import DashboardLayout  from "../layouts/dashboard/DashboardLayout";
 
 import ProtectedRoute from "./ProtectedRoute";
-import EmsLoader from "../components/EmsLoader";
+import { EmsLoader } from "../components";
 
 const Login = lazy(() => import("../pages/Login"));
 const Dashboard = lazy(() => import("../pages/Dashboard"));
 const Departments = lazy(() => import("../pages/Departments"));
+const Roles        = lazy(() => import("../pages/Role"));
+const Employees        = lazy(() => import("../pages/Employees"));
+
 const ProtectedPage = ({ children }) => (
   <ProtectedRoute>
     <DashboardLayout>{children}</DashboardLayout>
@@ -40,6 +43,23 @@ const AppRoutes = () => (
         }
       />
 
+      <Route
+        path="/roles"
+        element={
+          <ProtectedPage>
+            <Roles />
+          </ProtectedPage>
+        }
+      />
+       <Route
+        path="/employees"
+        element={
+          <ProtectedPage>
+            <Employees />
+          </ProtectedPage>
+        }
+      />
+
       {/* Fallback */}
       <Route path="*" element={<Navigate to="/login" replace />} />
     </Routes>
@@ -47,9 +67,3 @@ const AppRoutes = () => (
 );
 
 export default AppRoutes;
-
-
-
-
-
-

@@ -4,7 +4,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 import { loginUser, selectAuthLoading, selectAuthError, clearError } from "../store/authSlice";
-import { validateLoginForm } from "../utils/authValidation"; // ✅ from utils
+import { validateLoginForm } from "../utils/authValidation"; 
 
 const INITIAL_FORM = { username: "", password: "" };
 
@@ -45,7 +45,6 @@ export const useLogin = () => {
         username: form.username.trim(),
         password: form.password.trim(),
       };
-//await removed in this line because unwabted
       const result = await  dispatch(loginUser(trimmed));
       if (loginUser.fulfilled.match(result)) {
         toast.success("Login successful");

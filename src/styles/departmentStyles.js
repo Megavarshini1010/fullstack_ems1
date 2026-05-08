@@ -65,24 +65,26 @@ export const deptHeadCellBaseSx = {
 
 export const deptHeadCellIdSx = {
   ...deptHeadCellBaseSx,
-  background: "linear-gradient(90deg,#c2410c,#d95b14)",
+  bgcolor: "#f97316",
   width: 110,
 };
 
 export const deptHeadCellDefaultSx = {
   ...deptHeadCellBaseSx,
-  background: "linear-gradient(90deg,#ea580c,#f97316)",
+  bgcolor: "#f97316",
+  width: 180,
+  maxWidth: 180,
 };
 
 export const deptHeadCellDateSx = {
   ...deptHeadCellBaseSx,
-  background: "linear-gradient(90deg,#ea580c,#f97316)",
+  bgcolor: "#f97316",
   width: 170,
 };
 
 export const deptHeadCellActionsSx = {
   ...deptHeadCellBaseSx,
-  background: "linear-gradient(90deg,#ea580c,#f97316)",
+  bgcolor: "#f97316",
   width: 90,
   textAlign: "center",
 };
@@ -114,6 +116,10 @@ export const deptNameCellSx = {
   fontWeight: 600,
   color: "#1C1917",
   fontSize: "0.88rem",
+  width: 180,
+  maxWidth: 180,
+  overflow: "hidden",
+  textOverflow: "ellipsis",
   whiteSpace: "nowrap",
 };
 
@@ -270,4 +276,4 @@ export const deptConfirmBodySx = {
 export const deptConfirmNoEmpSx = {
   color: "#44403c",
   fontSize: "0.9rem",
-};
+};  

@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
 import { Navigate } from "react-router-dom";
 import AuthService from "../service/authService";
-import PropsTypes from "prop-types";
-
+import PropTypes from "prop-types"; 
 const ProtectedRoute = ({ children }) => {
   const [status, setStatus] = useState("checking");
 
@@ -21,7 +20,7 @@ const ProtectedRoute = ({ children }) => {
   return children ?? null;
 };
 ProtectedRoute.propTypes={
-  children:PropsTypes.node.isRequired,
+ children: PropTypes.node.isRequired,
 };
 
 export default ProtectedRoute;

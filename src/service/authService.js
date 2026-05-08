@@ -1,4 +1,5 @@
 import axiosInstance from "../constants/axiosInstance";
+import { API_ENDPOINTS } from "../constants/apiEndPoints";
 import Cookies from "js-cookie";
 
 const COOKIE_OPTIONS = {
@@ -29,7 +30,7 @@ const saveUser = (user) => {
 
 const login = async (data) => {
   const response = await axiosInstance.post(
-    "/api/auth/login",
+    API_ENDPOINTS.AUTH.LOGIN,
     data
   );
 
@@ -44,7 +45,7 @@ const login = async (data) => {
 
 const register = async (data) => {
   const response = await axiosInstance.post(
-    "/api/auth/register",
+    API_ENDPOINTS.AUTH.REGISTER,
     data
   );
 
@@ -57,7 +58,7 @@ const register = async (data) => {
 
 const logout = async () => {
   try {
-    await axiosInstance.post("/api/auth/logout");
+    await axiosInstance.post(API_ENDPOINTS.AUTH.LOGOUT);
   } catch {
     // ignore API failure
   } finally {
